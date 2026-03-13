@@ -1,2 +1,3 @@
 
 This is a hands-on session.
+This is a line after creating a first branch. (Task 2 Step 1)
